@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://annamlabs.com">
-    <img src="./assets/annamlabs-hero.svg" alt="AnNam Labs — Big ideas. Small egos. Real software." width="100%" />
+    <img src="https://raw.githubusercontent.com/AnNamLabs/.github/6a8d31b31ba335b7e05fca40aa1dfe9e4ae00cc8/profile/assets/annamlabs-hero.svg" alt="AnNam Labs — Big ideas. Small egos. Real software." width="100%" />
   </a>
   <br />
   <b>End-to-end software & AI, built in Việt Nam.</b>
