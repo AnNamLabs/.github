@@ -11,8 +11,8 @@
     <circle cx="1121" cy="-25" r="195" fill="#B98760" opacity=".1"/>
     <circle cx="859" cy="315" r="126" fill="#E1C0A1" opacity=".055"/>
     <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Arial, sans-serif">
-      <rect x="52" y="38" width="211" height="28" rx="14" fill="#F5F3ED" fill-opacity=".075" stroke="#DBB99B" stroke-opacity=".35"/>
-      <circle cx="69" cy="52" r="4" fill="#9DD7AF"/><text x="83" y="56" font-size="12" font-weight="650" letter-spacing="1.5" fill="#E4D8CA">BUILDING FROM VIỆT NAM</text>
+      <rect x="52" y="38" width="246" height="28" rx="14" fill="#F5F3ED" fill-opacity=".075" stroke="#DBB99B" stroke-opacity=".35"/>
+      <circle cx="74" cy="52" r="4" fill="#9DD7AF"/><text x="88" y="56" font-size="12" font-weight="650" letter-spacing="1.5" fill="#E4D8CA">BUILDING FROM VIỆT NAM</text>
       <text x="50" y="130" font-size="63" font-weight="800" letter-spacing="-3" fill="#F5F3ED">AnNam<tspan fill="#D6A675"> Labs</tspan></text>
       <text x="54" y="166" font-size="23" font-weight="570" fill="#E1E6DE">Big ideas. Small egos. Real software.</text>
       <text x="54" y="195" font-size="15" fill="#BCCDC2">End-to-end software &amp; AI · from first sketch to production.</text>
